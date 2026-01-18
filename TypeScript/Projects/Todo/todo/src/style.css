@@ -1,0 +1,90 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --bg-color: #f4f6f8;
+  --card-bg: #ffffff;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --text-color: #1f2937;
+  --muted-text: #6b7280;
+  --border-radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--text-color);
+}
+
+/* App container */
+.container {
+  background: var(--card-bg);
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  border-radius: var(--border-radius);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Form */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border-radius: var(--border-radius);
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+form input:focus {
+  border-color: var(--primary);
+}
+
+form button {
+  padding: 10px 16px;
+  font-size: 1rem;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Todo list */
+.todoContainer {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+}
+
+.todoContainer p {
+  text-align: center;
+  color: var(--muted-text);
+  font-size: 0.95rem;
+}
